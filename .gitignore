@@ -1,0 +1,36 @@
+# prodotti dei rendering e del montaggio (si rigenerano dagli script)
+fot/
+out/
+scene/
+clip/
+vecchi/
+prove/
+provini/
+log/
+dati/
+osl/
+__pycache__/
+*.pyc
+*.mp4
+*.wav
+*.blend
+*.blend1
+/due_soli/audio/*.png
+# voci di altri, scaricate solo come anteprima, e file di servizio
+due_soli/voci_anteprima/
+due_soli/voci_scelta/
+/peso/voci/*
+!/peso/voci/tu.mp3
+!/peso/voci/nonna.mp3
+!/peso/voci/vigile.mp3
+!/peso/voci/pass.mp3
+!/peso/voci/talpa.mp3
+!/peso/voci/magma.mp3
+!/peso/voci/gelataio.mp3
+!/peso/voci/sfx_*.mp3
+/peso/ANTEPRIMA_VOCI.mp3
+/due_soli/audio/colonna_sonora_prova.mp3
+# segreti
+.env*
+*.pem
+*.key
